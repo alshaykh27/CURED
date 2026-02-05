@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CURED</title>
+ <link rel="stylesheet" href="curd.css">
+</head>
+<body>
+    <div class="curd">
+        <div class="header">
+            <h2>curd</h2>
+            <p>PROUDECT MANAGEMENT SYSTEM</p>
+        </div>
+        <div class="input">
+            <input type="text" id="title" placeholder="title">
+            <div class="price">
+                <input onkeyup="GetTotal()" type="number" id="price" placeholder="price">
+                <input onkeyup="GetTotal()" type="number" id="taxes" placeholder="taxes">
+                <input onkeyup="GetTotal()" type="number" id="ads" placeholder="ads">
+                <input onkeyup="GetTotal()" type="number" id="discount" placeholder="discount">
+                <span id="total"> </span>
+            </div>
+            
+             <input type="text" id="count" placeholder="count">
+            <input type="text" id="category" placeholder="category">
+            <button id="submit" >create</button>
+
+        </div>
+        <div class="output">
+            <div class="SearchBox">
+                <input   onkeyup="SearchData(this.value)" type="text" id="search" placeholder="Search">
+                <div class="btnsearch">
+                        <button onclick=" GetSearchMood(this.id)"  id="SearchTitle">Search By Title</button>
+                        <button onclick=" GetSearchMood(this.id)"  id="SearchCtagory">Search By Category</button>
+                </div>
+            </div>
+
+        </div>
+        <div id="dalateall">
+            
+        </div>
+        <table>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Price</th>
+                <th>Taxes</th>
+                <th>Ads</th>
+                <th>Discount</th> 
+                <th>Total</th>
+                <th>Category</th>
+                <th>count</th>
+                <th>Update</th>
+                <th>Delete</th>
+            </tr>
+            <tbody id="tbody">
+                
+                
+    
+            </tbody>
+        </table>
+    </div>
+    <script src="curd.js"></script>
+</body>
+</html>

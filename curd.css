@@ -1,0 +1,150 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #222;
+    color: #fff;
+    font-family: sans-serif;
+}
+
+.curd{
+    width: 80%;
+    margin: auto;
+}
+
+ /* Header  */
+.header{
+    text-align: center;
+    text-transform: uppercase;
+    margin: 10px 0;
+}
+
+/* ---------- Inputs ---------- */
+input{
+    width: 100%;
+    border: none;
+    outline: none;
+    height: 30px;
+    margin: 4px 0;
+    padding: 4px 6px;
+    border-radius: 5px;
+    background-color: #12151b;
+    color: #fff;
+}
+
+input:focus{
+    transform: scale(1.03);
+    background-color: #0d1117;
+}
+
+/* ---------- Price Section ---------- */
+.price{
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+.price input{
+    width: 20%;
+}
+
+/* ---------- Total ---------- */
+#total{
+    background-color: #ff4f8b;
+    padding: 6px 4px;
+    border-radius: 5px;
+}
+
+#total::before{
+    content: "Total : ";
+}
+
+/* ---------- Buttons ---------- */
+button{
+    width: 100%;
+    height: 35px;
+    border: none;
+    outline: none;
+    border-radius: 30px;
+    background: linear-gradient(to right,#a445ff,#00c6ff);
+    color: #fff;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+button:focus{
+    background: linear-gradient(to right,#00c6ff,#7b2ff7);
+    letter-spacing: 1px;
+    box-shadow: 0 0 10px rgba(0,198,255,0.8);
+}
+
+/* ---------- Search Buttons ---------- */
+.btnsearch{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.btnsearch button{
+    width: 45%;
+}
+
+#dalateall{
+    margin: 20px 0;
+}
+
+/* ---------- Table ---------- */
+table{
+    width: 100%;
+    text-align: center;
+    margin: 20px 0;
+    border-spacing: 0;
+}
+
+table th{
+    text-transform: uppercase;
+}
+
+table th,
+table td{
+    padding: 6px;
+}
+
+/* ================== RESPONSIVE ================== */
+
+/* Tablets & Mobiles */
+@media (max-width: 768px){
+    .curd{
+        width: 95%;
+    }
+
+    table{
+        font-size: 13px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 600px){
+
+    .price input{
+        width: 100%;
+    }
+
+    .btnsearch{
+        flex-direction: column;
+    }
+
+    .btnsearch button{
+        width: 100%;
+    }
+
+    table{
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
